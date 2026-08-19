@@ -275,4 +275,4 @@ python server.py
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ScottZt/jin-ce-zhi-suan&type=Date)](https://star-history.com/#ScottZt/jin-ce-zhi-suan&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=ScottZt/jin-ce-zhi-suan&type=Date)](https://star-history.dera.page/#ScottZt/jin-ce-zhi-suan&Date)
